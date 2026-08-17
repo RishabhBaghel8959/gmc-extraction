@@ -1,0 +1,5 @@
+google-genai>=1.0.0
+pdfplumber>=0.11.0
+pydantic>=2.13.0
+python-dotenv>=1.2.0
+pytest>=9.1.0

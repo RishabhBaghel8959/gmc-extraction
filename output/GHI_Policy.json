@@ -1,0 +1,245 @@
+{
+  "insurer": {
+    "insurer_name": "Care Health Insurance Limited",
+    "tpa_name": null
+  },
+  "previous_policy": {
+    "inception_date": "17-Mar-2022",
+    "renewal_date": "16-Mar-2023",
+    "policy_tenure": "12 months",
+    "inception_premium": "Rs. 544,804"
+  },
+  "policy_structure": {
+    "family_structure": [
+      "Employee",
+      "Spouse",
+      "Children"
+    ],
+    "sum_insured_tiers": [
+      "2,00,000"
+    ]
+  },
+  "demographics": {
+    "employees": 86,
+    "spouses": null,
+    "children": null,
+    "parents_or_parents_in_law": null,
+    "total_lives_covered": 152
+  },
+  "room_rent_hospitalization": {
+    "room_rent": {
+      "status": "Covered",
+      "value": "Flat Sum insured",
+      "notes": "Maximum eligibility for Normal Hospitalization No Limit for SI Rs. 200,000",
+      "source_snippet": "In-patient Care Flat Sum insured\nRoom Rent ... Maximum eligibility for Normal Hospitalization No Limit"
+    },
+    "icu_charges": {
+      "status": "Covered",
+      "value": "No Limit",
+      "notes": "Maximum eligibility for ICU Hospitalization No Limit for SI Rs. 200,000",
+      "source_snippet": "Maximum eligibility for ICU Hospitalization No Limit"
+    },
+    "pre_hospitalization": {
+      "status": "Covered",
+      "value": "30 days",
+      "notes": null,
+      "source_snippet": "Pre & Post Hospitalization is covered for 30 days"
+    },
+    "post_hospitalization": {
+      "status": "Covered",
+      "value": "60 days",
+      "notes": null,
+      "source_snippet": "Pre & Post Hospitalization is covered for 30 days and 60 days respectively."
+    }
+  },
+  "maternity": {
+    "nine_month_waiting_period": {
+      "status": "Waived Off",
+      "value": null,
+      "notes": "Waived for all Insured Members.",
+      "source_snippet": "9 month waiting period in respect of maternity claims waived for all Insured Members."
+    },
+    "baby_day_one_cover": {
+      "status": "Covered",
+      "value": "Upto family floater Sum Insured",
+      "notes": null,
+      "source_snippet": "New Born Baby covered from day one within family floater Sum Insured applicable to the Employee."
+    },
+    "vaccination_coverage": {
+      "status": "Not Covered",
+      "value": null,
+      "notes": "Pre & Post natal expenses are not covered, implying vaccination is not covered.",
+      "source_snippet": "Pre & Post natal expenses are not covered."
+    },
+    "normal_delivery_metro": {
+      "status": "Covered",
+      "value": "Rs. 75,000",
+      "notes": "Payable for first two dependent children only, for Employees or Spouse Only",
+      "source_snippet": "Maximum Limit for Maternity claims is Rs. 75,000 for Normal"
+    },
+    "normal_delivery_non_metro": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "c_section_metro": {
+      "status": "Covered",
+      "value": "Rs. 75,000",
+      "notes": "Payable for first two dependent children only, for Employees or Spouse Only",
+      "source_snippet": "Maximum Limit for Maternity claims is Rs. 75,000 for ... LSCS"
+    },
+    "c_section_non_metro": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    }
+  },
+  "waiting_periods": {
+    "initial_30_day": {
+      "status": "Waived Off",
+      "value": null,
+      "notes": "Waived off for existing members and new joinees.",
+      "source_snippet": "30 Days Wait Period condition is waived off for existing members and new joinees."
+    },
+    "first_second_year": {
+      "status": "Waived Off",
+      "value": null,
+      "notes": "Waived off for all Insured Members for specific diseases.",
+      "source_snippet": "First & Second year exclusion condition for specific diseases is waived off for all Insured Members."
+    },
+    "pre_existing_disease": {
+      "status": "Waived Off",
+      "value": null,
+      "notes": "Covered for existing members and new joinees.",
+      "source_snippet": "Pre-existing diseases are covered for existing members and new joinees."
+    }
+  },
+  "other_benefits": {
+    "day_care_expenses": {
+      "status": "Covered",
+      "value": null,
+      "notes": "List of Day Care procedure attached as 'Annexure A under Know your policy Better'",
+      "source_snippet": "Day Care Treatment : List of Day Care procedure attached as “Annexure A"
+    },
+    "opd_benefit": {
+      "status": "Not Covered",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "teleconsultation": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "pharmacy_discount": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "domiciliary_hospitalization": {
+      "status": "Not Covered",
+      "value": null,
+      "notes": "Specifically excluded.",
+      "source_snippet": "Domiciliary Hospitalization is specifically excluded."
+    },
+    "annual_health_checkup": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "modern_treatment": {
+      "status": "Covered",
+      "value": "Upto 50% of the Sum Insured",
+      "notes": "As per terms and conditions.",
+      "source_snippet": "Modern treatments ... covered under the policy as per terms and conditions upto 50% of the Sum Insured."
+    },
+    "bariatric_treatment": {
+      "status": "Covered",
+      "value": "Upto 50% of the Sum Insured",
+      "notes": "As per terms and conditions.",
+      "source_snippet": "Bariatric Surgery covered under the policy as per terms and conditions upto 50% of the Sum Insured."
+    },
+    "psychiatric_treatment": {
+      "status": "Covered",
+      "value": "Upto 50% of the Sum Insured",
+      "notes": "As per terms and conditions. Excludes mental retardation, cerebral palsy, cretinism, Mongolism, mental intellectual disability, Parkinson’s, Alzheimer’s, Dementia.",
+      "source_snippet": "psychiatric treatments ... covered under the policy as per terms and conditions upto 50% of the Sum Insured."
+    },
+    "ayush_treatment": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "lgbtq_coverage": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "live_in_partner_coverage": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "organ_donor_expenses": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    }
+  },
+  "infertility_ambulance": {
+    "infertility_treatment": {
+      "status": "Not Covered",
+      "value": null,
+      "notes": "Infertility & related ailments including male sterility are outside the scope of this policy.",
+      "source_snippet": "Infertility & related ailments including male sterility ... are outside the scope of this policy."
+    },
+    "surrogacy": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "ambulance_charges": {
+      "status": "Covered",
+      "value": "Rs. 1,000/- per claim",
+      "notes": null,
+      "source_snippet": "Ambulance charges payable up to a maximum amount of Rs. 1,000/- per claim."
+    },
+    "air_ambulance_charges": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    }
+  },
+  "buffer_waiver": {
+    "corporate_buffer_limit": {
+      "status": "Applied",
+      "value": "Rs. 5 LAKH",
+      "notes": "Additional Sum Insured over and above family floater Sum Insured per Insured Family for specific critical illnesses.",
+      "source_snippet": "Our Aggregate Liability in respect of all such claims under Corporate Floater shall not exceed Rs. 5 LAKH"
+    },
+    "disease_wise_capping": {
+      "status": "Applied",
+      "value": "For specified Critical Illnesses only",
+      "notes": "Corporate Floater is only for Renal Failure, Cerebro-Vascular Strokes, Heart Surgery, Malignancy, Encephalitis, Neuro Surgery, Total Replacement of Joints, Liver Disorder, Grievous injury.",
+      "source_snippet": "Critical Illness for the Corporate Floater shall mean the following diseases only: a. Renal Failure..."
+    }
+  },
+  "metadata": {
+    "source_file": "GHI_Policy.pdf",
+    "extraction_method": "llm",
+    "model": "gemini-2.5-flash",
+    "warnings": []
+  }
+}

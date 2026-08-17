@@ -1,0 +1,245 @@
+{
+  "insurer": {
+    "insurer_name": "Niva Bupa Health Insurance Company Limited (formerly known as Max Bupa Health Insurance Company Limited)",
+    "tpa_name": null
+  },
+  "previous_policy": {
+    "inception_date": "01-August-2023",
+    "renewal_date": "31-July-2024",
+    "policy_tenure": "12 months",
+    "inception_premium": "Rs. 98,476"
+  },
+  "policy_structure": {
+    "family_structure": [
+      "Employee",
+      "Spouse",
+      "Kids"
+    ],
+    "sum_insured_tiers": [
+      "INR 5 Lakhs"
+    ]
+  },
+  "demographics": {
+    "employees": 9,
+    "spouses": null,
+    "children": null,
+    "parents_or_parents_in_law": null,
+    "total_lives_covered": 20
+  },
+  "room_rent_hospitalization": {
+    "room_rent": {
+      "status": "Covered",
+      "value": "1%",
+      "notes": "Pro-rated proportion of Associated Medical Expenses if room rent is higher than eligibility.",
+      "source_snippet": "N orm al 1% If the Insured Person is adm itted in the H ospital in a room category"
+    },
+    "icu_charges": {
+      "status": "Covered",
+      "value": "2%",
+      "notes": "Pro-rated proportion of Associated Medical Expenses if ICU charges are higher than eligibility.",
+      "source_snippet": "ICU 2% If the Insured Person is adm itted in the H ospital in a room category"
+    },
+    "pre_hospitalization": {
+      "status": "Covered",
+      "value": "30 days",
+      "notes": null,
+      "source_snippet": "Pre H ospitalization M edical Expenses Covered upto Sum Insured for 30 days"
+    },
+    "post_hospitalization": {
+      "status": "Covered",
+      "value": "60 days",
+      "notes": null,
+      "source_snippet": "Post H ospitalization M edical Expenses Covered upto Sum Insured for 60 days"
+    }
+  },
+  "maternity": {
+    "nine_month_waiting_period": {
+      "status": "Waived Off",
+      "value": null,
+      "notes": "Maternity expenses mentioned without a waiting period, and other waiting periods are waived.",
+      "source_snippet": "M aternity Expenses N orm al 25,000 C-Section 35,000"
+    },
+    "baby_day_one_cover": {
+      "status": "Covered",
+      "value": null,
+      "notes": "New born baby covered from date of delivery if endorsement received within 90 days.",
+      "source_snippet": "N ew born baby w ould be covered from the date of delivery provided w e receive the endorsem ent"
+    },
+    "vaccination_coverage": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "normal_delivery_metro": {
+      "status": "Covered",
+      "value": "INR 25,000",
+      "notes": "No metro/non-metro split explicitly mentioned.",
+      "source_snippet": "N orm al 25,000"
+    },
+    "normal_delivery_non_metro": {
+      "status": "Covered",
+      "value": "INR 25,000",
+      "notes": "No metro/non-metro split explicitly mentioned.",
+      "source_snippet": "N orm al 25,000"
+    },
+    "c_section_metro": {
+      "status": "Covered",
+      "value": "INR 35,000",
+      "notes": "No metro/non-metro split explicitly mentioned.",
+      "source_snippet": "C-Section 35,000"
+    },
+    "c_section_non_metro": {
+      "status": "Covered",
+      "value": "INR 35,000",
+      "notes": "No metro/non-metro split explicitly mentioned.",
+      "source_snippet": "C-Section 35,000"
+    }
+  },
+  "waiting_periods": {
+    "initial_30_day": {
+      "status": "Waived Off",
+      "value": null,
+      "notes": null,
+      "source_snippet": "Initial W aiting Period W aived O ff"
+    },
+    "first_second_year": {
+      "status": "Waived Off",
+      "value": null,
+      "notes": null,
+      "source_snippet": "2 yr exclusions (D isease Specific Exclusions) W aived O ff"
+    },
+    "pre_existing_disease": {
+      "status": "Waived Off",
+      "value": null,
+      "notes": null,
+      "source_snippet": "Pre-Existing D isease (PED ) W aived O ff"
+    }
+  },
+  "other_benefits": {
+    "day_care_expenses": {
+      "status": "Covered",
+      "value": "Upto Sum Insured",
+      "notes": null,
+      "source_snippet": "Listed D ay Care Treatm ent Covered upto Sum Insured"
+    },
+    "opd_benefit": {
+      "status": "Not Covered",
+      "value": null,
+      "notes": null,
+      "source_snippet": "O PD Coverage N ot Covered"
+    },
+    "teleconsultation": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "pharmacy_discount": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "domiciliary_hospitalization": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "annual_health_checkup": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "modern_treatment": {
+      "status": "Covered",
+      "value": null,
+      "notes": "Cochlear Implant Treatment restricted to 50% of SI. 50% co-pay for Cyberknife, Robotic Surgery, Bio-absorbable Stent, FAME TO Laser Surgery, Toric lens, KT Laser Prostate.",
+      "source_snippet": "Cochlear Im plant Treatm ent - Restricted to 50% of the Sum Insured"
+    },
+    "bariatric_treatment": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "psychiatric_treatment": {
+      "status": "Covered",
+      "value": null,
+      "notes": null,
+      "source_snippet": "Psychiatric Ailm ents / Functional Endoscopic Sinus Surgery / M ental illness covered"
+    },
+    "ayush_treatment": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "lgbtq_coverage": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "live_in_partner_coverage": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "organ_donor_expenses": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    }
+  },
+  "infertility_ambulance": {
+    "infertility_treatment": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "surrogacy": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    },
+    "ambulance_charges": {
+      "status": "Covered",
+      "value": "INR 1000 per hospitalization",
+      "notes": null,
+      "source_snippet": "Em ergency Am bulance IN R 1000 per hospitalization"
+    },
+    "air_ambulance_charges": {
+      "status": "Not Mentioned",
+      "value": null,
+      "notes": null,
+      "source_snippet": null
+    }
+  },
+  "buffer_waiver": {
+    "corporate_buffer_limit": {
+      "status": "Not Covered",
+      "value": null,
+      "notes": null,
+      "source_snippet": "Corporate Floater N ot Covered"
+    },
+    "disease_wise_capping": {
+      "status": "Applied",
+      "value": "Various specific limits",
+      "notes": "Specific capping for various diseases like Haemorrhoidectomy (Rs. 40,000), Cholecystectomy (Rs. 35,000), Hernioplasty (Rs. 45,000/50,000), Cataract (Rs. 25,000 per eye), Hysterectomy (Rs. 55,000), Knee/Hip Replacement (Rs. 100,000/150,000).",
+      "source_snippet": "D isease w ise capping H aem orrhoidectom y including Cost of stapler- 40000, H aem orrhoidectom y and Fissurectom y"
+    }
+  },
+  "metadata": {
+    "source_file": "GMC_Renewal_Policy.pdf",
+    "extraction_method": "llm",
+    "model": "gemini-2.5-flash",
+    "warnings": []
+  }
+}
